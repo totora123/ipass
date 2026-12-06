@@ -12,7 +12,7 @@
 <body>
 <!--AEM-START-->
 <!--
-  ===== HLB Connect x IPASS "Giao dich lien tay - Nhan ngay qua khung" | v1.8.1 =====
+  ===== HLB Connect x IPASS "Giao dich lien tay - Nhan ngay qua khung" | v1.8.2 =====
   CAN THAY TRUOC KHI GO-LIVE (tim theo tu khoa):
   1. __HEAD_BANNER__ : thay khoi .ph trong #cb-hero bang <picture> mau ngay ben duoi no.
      Desktop 2400x900, mobile 1080x1350.
@@ -219,13 +219,7 @@
 
 /* ---------- sprite sheet: icon tu video (dung yen o khung cuoi, hover chay 1 luot, popup lap) ---------- */
 #hlbcb .sp{display:block;width:100%;height:100%;background-repeat:no-repeat;background-size:2000% 100%;background-position:100% 0}
-@keyframes hlb-sp{from{background-position:0 0}to{background-position:100% 0}}
-@keyframes hlb-sp-loop{0%{background-position:0 0;animation-timing-function:steps(20,jump-none)}62%,100%{background-position:100% 0}}
-@media(hover:hover) and (pointer:fine){
-  #hlbcb .vc:hover .has-sp .sp{animation:hlb-sp 1.45s steps(20,jump-none) both}
-  #hlbcb .vc:hover .has-sp .iw{transform:none}
-}
-#hlbcb .vd-art .sp{animation:hlb-sp-loop 2.4s infinite}
+@media(hover:hover) and (pointer:fine){#hlbcb .vc:hover .has-sp .iw{transform:none}}
 
 /* ---------- popup voucher ---------- */
 #hlbcb .vdlg{
@@ -717,6 +711,41 @@
   var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -6% 0px'}):null;
   $$('.rv').forEach(function(el){if(io)io.observe(el);else el.classList.add('in')});
 
+  /* ---------- sprite icon: JS lat tung khung (chay on dinh tren Safari iOS) ---------- */
+  var SPF=20,SPMS=70,SPHOLD=1000;
+  function spSet(el,i){el.style.backgroundPosition=(i/(SPF-1)*100)+'% 0'}
+  function spStop(el){if(el._t){clearTimeout(el._t);el._t=0}el._run=false;spSet(el,SPF-1)}
+  function spPlay(el,loop){
+    if(reduce||!el)return;spStop(el);el._run=true;var i=0;
+    (function tick(){
+      if(!el._run)return;spSet(el,i);
+      if(i<SPF-1){i++;el._t=setTimeout(tick,SPMS)}
+      else if(loop){i=0;el._t=setTimeout(tick,SPHOLD)}
+      else{el._run=false;el._t=0}
+    })();
+  }
+  (function(){
+    var cards=$$('#cb-vgrid .vc');
+    var fine=window.matchMedia&&window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+    cards.forEach(function(c){
+      var sp=c.querySelector('.sp');if(!sp)return;
+      var m=/url\(["']?([^"')]+)/.exec(sp.style.backgroundImage||'');if(m){var im=new Image();im.src=m[1]}
+      if(fine){
+        c.addEventListener('mouseenter',function(){spPlay(sp,false)});
+        c.addEventListener('mouseleave',function(){spStop(sp)});
+      }
+    });
+    /* cam ung: chay 1 luot khi the vao man hinh, chay lai khi cuon ra roi vao lai */
+    if(!fine&&'IntersectionObserver' in window){
+      var seen=new IntersectionObserver(function(es){es.forEach(function(e){
+        var sp=e.target.querySelector('.sp');if(!sp)return;
+        if(e.isIntersecting){var d=(cards.indexOf(e.target)%2)*160;setTimeout(function(){spPlay(sp,false)},d)}
+        else spStop(sp);
+      })},{threshold:.6});
+      cards.forEach(function(c){seen.observe(c)});
+    }
+  })();
+
   /* ---------- popup voucher ---------- */
   (function(){
     var dlg=$('#cb-vdlg'),cards=$$('#cb-vgrid .vc');
@@ -728,7 +757,7 @@
     function fill(i){
       cur=(i+cards.length)%cards.length;var c=cards[cur];
       var m=c.className.match(/\ba\d\b/);stage.className='vd-stage'+(m?' '+m[0]:'');
-      var ar=c.querySelector('.art');art.innerHTML=ar.innerHTML;var fx=ar.className.match(/\bfx-\w+/);art.className='vd-art'+(fx?' '+fx[0]:'');var im=art.querySelector('img');if(im)im.removeAttribute('loading');
+      var old=art.querySelector('.sp');if(old)spStop(old);var ar=c.querySelector('.art');art.innerHTML=ar.innerHTML;var fx=ar.className.match(/\bfx-\w+/);art.className='vd-art'+(fx?' '+fx[0]:'');var im=art.querySelector('img');if(im)im.removeAttribute('loading');var ps=art.querySelector('.sp');if(ps)spPlay(ps,true);
       tEl.textContent=txt(c,'.f2 .vn');dEl.textContent=txt(c,'.f2 .dl');
       minEl.textContent=txt(c,'.f2 [data-k="min"] .v');limEl.textContent=txt(c,'.f2 [data-k="lim"] .v');
       cnt.textContent=(cur+1)+'/'+cards.length;
@@ -740,7 +769,7 @@
       document.documentElement.style.overflow='hidden';
     }
     function close(){if(canModal&&dlg.open){dlg.close()}else{dlg.removeAttribute('open');onClose()}}
-    function onClose(){document.documentElement.style.overflow='';if(opener&&opener.focus)opener.focus({preventScroll:true})}
+    function onClose(){var ps=art.querySelector('.sp');if(ps)spStop(ps);document.documentElement.style.overflow='';if(opener&&opener.focus)opener.focus({preventScroll:true})}
     dlg.addEventListener('close',onClose);
     cards.forEach(function(c,i){c.addEventListener('click',function(){open(i,c)})});
     $('#cb-vd-x').addEventListener('click',close);
