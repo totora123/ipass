@@ -12,7 +12,7 @@
 <body>
 <!--AEM-START-->
 <!--
-  ===== HLB Connect x IPASS "Giao dich lien tay - Nhan ngay qua khung" | v1.8.3 =====
+  ===== HLB Connect x IPASS "Giao dich lien tay - Nhan ngay qua khung" | v1.8.4 =====
   CAN THAY TRUOC KHI GO-LIVE (tim theo tu khoa):
   1. __HEAD_BANNER__ : thay khoi .ph trong #cb-hero bang <picture> mau ngay ben duoi no.
      Desktop 2400x900, mobile 1080x1350.
@@ -218,7 +218,7 @@
 #hlbcb .vd-art.fx-still img{animation:hlb-bob 2.2s ease-in-out infinite}
 
 /* ---------- sprite sheet: icon tu video (dung yen o khung cuoi, hover chay 1 luot, popup lap) ---------- */
-#hlbcb .sp{display:block;width:100%;height:100%;background-repeat:no-repeat;background-size:2000% 100%;background-position:100% 0}
+#hlbcb .sp{transition:none!important;animation:none!important;display:block;width:100%;height:100%;background-repeat:no-repeat;background-size:2000% 100%;background-position:100% 0}
 @media(hover:hover) and (pointer:fine){#hlbcb .vc:hover .has-sp .iw{transform:none}}
 
 /* ---------- popup voucher ---------- */
@@ -437,7 +437,8 @@
   #hlbcb .sticky.show:hover{transform:none}
 }
 @media(prefers-reduced-motion:reduce){
-  #hlbcb *{animation-duration:.01ms!important;transition-duration:.12s!important}
+  #hlbcb *{animation-duration:.01ms!important}
+  #hlbcb *:not(.sp){transition-duration:.12s!important}
   #hlbcb.js .rv{opacity:1;transform:none}
   #hlbcb .art img,#hlbcb .vd-art img{animation:none!important}
 }
@@ -858,7 +859,7 @@
     function paint(){
       var t=$('#cb-steps-track');
       var s0=$('#cb-vgrid .sp');
-      dv.textContent='ver: v1.8.3\nsprite: '+(s0?('img '+s0._ok+' | pos '+s0.style.backgroundPosition):'none')+'\nreduce-motion: '+(window.matchMedia('(prefers-reduced-motion: reduce)').matches?'BAT':'tat')+
+      dv.textContent='ver: v1.8.4\nsprite: '+(s0?('img '+s0._ok+' | pos '+s0.style.backgroundPosition):'none')+'\nreduce-motion: '+(window.matchMedia('(prefers-reduced-motion: reduce)').matches?'BAT':'tat')+
         '\nhover:none: '+window.matchMedia('(hover:none)').matches+
         '\ndialog.showModal: '+(typeof (document.createElement('dialog').showModal)==='function')+
         '\nmq<=560: '+window.matchMedia('(max-width:560px)').matches+
