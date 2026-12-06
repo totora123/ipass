@@ -12,7 +12,7 @@
 <body>
 <!--AEM-START-->
 <!--
-  ===== HLB Connect x IPASS "Giao dich lien tay - Nhan ngay qua khung" | v1.8.4 =====
+  ===== HLB Connect x IPASS "Giao dich lien tay - Nhan ngay qua khung" | v1.8.5 =====
   CAN THAY TRUOC KHI GO-LIVE (tim theo tu khoa):
   1. __HEAD_BANNER__ : thay khoi .ph trong #cb-hero bang <picture> mau ngay ben duoi no.
      Desktop 2400x900, mobile 1080x1350.
@@ -218,6 +218,11 @@
 #hlbcb .vd-art.fx-still img{animation:hlb-bob 2.2s ease-in-out infinite}
 
 /* ---------- sprite sheet: icon tu video (dung yen o khung cuoi, hover chay 1 luot, popup lap) ---------- */
+#hlbcb .has-sp .iw,#hlbcb .vd-art .iw{position:relative}
+#hlbcb .st{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#hlbcb .ready .st{visibility:hidden}
+#hlbcb .sp{position:absolute;inset:0;visibility:hidden}
+#hlbcb .ready .sp{visibility:visible}
 #hlbcb .sp{transition:none!important;animation:none!important;display:block;width:100%;height:100%;background-repeat:no-repeat;background-size:2000% 100%;background-position:100% 0}
 @media(hover:hover) and (pointer:fine){#hlbcb .vc:hover .has-sp .iw{transform:none}}
 
@@ -515,7 +520,7 @@
         <ul class="vgrid rv d1" id="cb-vgrid">
 
       <li><button type="button" class="vc a1 top" aria-haspopup="dialog" data-cta="voucher-ve-quoc-te">
-        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-1-ve-quoc-te.webp)"></span></span></span>
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><img class="st" src="assets/static-1-ve-quoc-te.webp" alt="" width="280" height="280" loading="lazy" decoding="async"><span class="sp" data-sp="assets/icon-1-ve-quoc-te.webp"></span></span></span>
         <span class="vb">
           <span class="face f1"><span class="vn">Vé máy bay quốc tế</span><span class="vd">GIẢM 300.000đ</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
           <span class="face f2" aria-hidden="true"><span class="vn">Vé máy bay quốc tế</span><span class="dl">Giảm 300.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Từ 1.500.000đ</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 1 lần/ 1 khách hàng</span></span><span class="hint">Xem chi tiết</span></span>
@@ -523,7 +528,7 @@
       </button></li>
 
       <li><button type="button" class="vc a2" aria-haspopup="dialog" data-cta="voucher-ve-noi-dia">
-        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-2-ve-noi-dia.webp)"></span></span></span>
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><img class="st" src="assets/static-2-ve-noi-dia.webp" alt="" width="280" height="280" loading="lazy" decoding="async"><span class="sp" data-sp="assets/icon-2-ve-noi-dia.webp"></span></span></span>
         <span class="vb">
           <span class="face f1"><span class="vn">Vé máy bay nội địa</span><span class="vd">GIẢM 50.000đ</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
           <span class="face f2" aria-hidden="true"><span class="vn">Vé máy bay nội địa</span><span class="dl">Giảm 50.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Không quy định</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 2 lần/ khách hàng, không quá 2 lần mỗi tháng</span></span><span class="hint">Xem chi tiết</span></span>
@@ -531,7 +536,7 @@
       </button></li>
 
       <li><button type="button" class="vc a3" aria-haspopup="dialog" data-cta="voucher-esim">
-        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-3-esim.webp)"></span></span></span>
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><img class="st" src="assets/static-3-esim.webp" alt="" width="280" height="280" loading="lazy" decoding="async"><span class="sp" data-sp="assets/icon-3-esim.webp"></span></span></span>
         <span class="vb">
           <span class="face f1"><span class="vn">eSIM du lịch</span><span class="vd">GIẢM 20%</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
           <span class="face f2" aria-hidden="true"><span class="vn">eSIM du lịch</span><span class="dl">Giảm 20%, tối đa 30.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Từ 160.000đ</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 1 lần/ khách hàng</span></span><span class="hint">Xem chi tiết</span></span>
@@ -539,7 +544,7 @@
       </button></li>
 
       <li><button type="button" class="vc a4" aria-haspopup="dialog" data-cta="voucher-khach-san">
-        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-4-khach-san.webp)"></span></span></span>
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><img class="st" src="assets/static-4-khach-san.webp" alt="" width="280" height="280" loading="lazy" decoding="async"><span class="sp" data-sp="assets/icon-4-khach-san.webp"></span></span></span>
         <span class="vb">
           <span class="face f1"><span class="vn">Đặt khách sạn</span><span class="vd">GIẢM 20%</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
           <span class="face f2" aria-hidden="true"><span class="vn">Đặt khách sạn</span><span class="dl">Giảm 20%, tối đa 100.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Từ 800.000đ</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 1 lần/ khách hàng</span></span><span class="hint">Xem chi tiết</span></span>
@@ -547,7 +552,7 @@
       </button></li>
 
       <li><button type="button" class="vc a5" aria-haspopup="dialog" data-cta="voucher-taxi">
-        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-5-taxi.webp)"></span></span></span>
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><img class="st" src="assets/static-5-taxi.webp" alt="" width="280" height="280" loading="lazy" decoding="async"><span class="sp" data-sp="assets/icon-5-taxi.webp"></span></span></span>
         <span class="vb">
           <span class="face f1"><span class="vn">Đặt taxi, xe sân bay</span><span class="vd">GIẢM 20.000đ</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
           <span class="face f2" aria-hidden="true"><span class="vn">Đặt taxi, xe sân bay</span><span class="dl">Giảm 20.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Từ 50.000đ</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 3 lần/ khách hàng, không quá 1 lần mỗi tháng</span></span><span class="hint">Xem chi tiết</span></span>
@@ -555,7 +560,7 @@
       </button></li>
 
       <li><button type="button" class="vc a6" aria-haspopup="dialog" data-cta="voucher-xe-khach-giai-tri">
-        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-6-xe-khach-giai-tri.webp)"></span></span></span>
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><img class="st" src="assets/static-6-xe-khach-giai-tri.webp" alt="" width="280" height="280" loading="lazy" decoding="async"><span class="sp" data-sp="assets/icon-6-xe-khach-giai-tri.webp"></span></span></span>
         <span class="vb">
           <span class="face f1"><span class="vn">Vui chơi giải trí, vé xe khách</span><span class="vd">GIẢM 10%</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
           <span class="face f2" aria-hidden="true"><span class="vn">Vui chơi giải trí, vé xe khách</span><span class="dl">Giảm 10%, tối đa 20.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Từ 150.000đ</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 2 lần/ khách hàng</span></span><span class="hint">Xem chi tiết</span></span>
@@ -563,7 +568,7 @@
       </button></li>
 
       <li><button type="button" class="vc a7" aria-haspopup="dialog" data-cta="voucher-san-golf">
-        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-7-san-golf.webp)"></span></span></span>
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><img class="st" src="assets/static-7-san-golf.webp" alt="" width="280" height="280" loading="lazy" decoding="async"><span class="sp" data-sp="assets/icon-7-san-golf.webp"></span></span></span>
         <span class="vb">
           <span class="face f1"><span class="vn">Đặt sân golf</span><span class="vd">GIẢM 200.000đ</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
           <span class="face f2" aria-hidden="true"><span class="vn">Đặt sân golf</span><span class="dl">Giảm 200.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Từ 2.000.000đ</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 1 lần/ khách hàng</span></span><span class="hint">Xem chi tiết</span></span>
@@ -571,7 +576,7 @@
       </button></li>
 
       <li><button type="button" class="vc a8" aria-haspopup="dialog" data-cta="voucher-nap-data">
-        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-8-nap-data.webp)"></span></span></span>
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><img class="st" src="assets/static-8-nap-data.webp" alt="" width="280" height="280" loading="lazy" decoding="async"><span class="sp" data-sp="assets/icon-8-nap-data.webp"></span></span></span>
         <span class="vb">
           <span class="face f1"><span class="vn">Nạp data, thẻ&nbsp;điện&nbsp;thoại</span><span class="vd">GIẢM 3%</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
           <span class="face f2" aria-hidden="true"><span class="vn">Nạp data, thẻ điện thoại</span><span class="dl">Giảm 3%, tối đa 10.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Từ 50.000đ</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 4 lần/ khách hàng, không quá 2 lần mỗi tháng</span></span><span class="hint">Xem chi tiết</span></span>
@@ -725,26 +730,26 @@
       else{el._run=false;el._t=0}
     })();
   }
+  /* tai sprite khi can: desktop tai ngam sau khi trang load, mobile chi tai khi mo popup */
+  function spLoad(sp,cb){
+    if(!sp)return;var u=sp.getAttribute('data-sp');if(!u)return;
+    if(sp._ready){cb&&cb();return}
+    var im=new Image();im.onload=function(){
+      sp.style.backgroundImage='url("'+u+'")';spSet(sp,SPF-1);sp._ready=1;
+      if(sp.parentNode)sp.parentNode.classList.add('ready');cb&&cb();
+    };im.src=u;
+  }
+  var fine=window.matchMedia&&window.matchMedia('(hover:hover) and (pointer:fine)').matches;
   (function(){
     var cards=$$('#cb-vgrid .vc');
-    var fine=window.matchMedia&&window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+    if(!fine)return; /* mobile: the dung yen, chi chay trong popup */
     cards.forEach(function(c){
       var sp=c.querySelector('.sp');if(!sp)return;
-      var m=/url\(["']?([^"')]+)/.exec(sp.style.backgroundImage||'');if(m){var im=new Image();im.onload=function(){sp._ok=im.naturalWidth};im.onerror=function(){sp._ok=-1};im.src=m[1]}
-      if(fine){
-        c.addEventListener('mouseenter',function(){spPlay(sp,false)});
-        c.addEventListener('mouseleave',function(){spStop(sp)});
-      }
+      c.addEventListener('mouseenter',function(){c._in=1;spLoad(sp,function(){if(c._in)spPlay(sp,false)})});
+      c.addEventListener('mouseleave',function(){c._in=0;if(sp._ready)spStop(sp)});
     });
-    /* cam ung: chay 1 luot khi the vao man hinh, chay lai khi cuon ra roi vao lai */
-    if(!fine&&'IntersectionObserver' in window){
-      var seen=new IntersectionObserver(function(es){es.forEach(function(e){
-        var sp=e.target.querySelector('.sp');if(!sp)return;
-        if(e.isIntersecting){var d=(cards.indexOf(e.target)%2)*160;setTimeout(function(){spPlay(sp,false)},d)}
-        else spStop(sp);
-      })},{threshold:.6});
-      cards.forEach(function(c){seen.observe(c)});
-    }
+    function pre(){cards.forEach(function(c,k){setTimeout(function(){spLoad(c.querySelector('.sp'))},k*120)})}
+    if(document.readyState==='complete')setTimeout(pre,1200);else window.addEventListener('load',function(){setTimeout(pre,1200)});
   })();
 
   /* ---------- popup voucher ---------- */
@@ -758,7 +763,7 @@
     function fill(i){
       cur=(i+cards.length)%cards.length;var c=cards[cur];
       var m=c.className.match(/\ba\d\b/);stage.className='vd-stage'+(m?' '+m[0]:'');
-      var old=art.querySelector('.sp');if(old)spStop(old);var ar=c.querySelector('.art');art.innerHTML=ar.innerHTML;var fx=ar.className.match(/\bfx-\w+/);art.className='vd-art'+(fx?' '+fx[0]:'');var im=art.querySelector('img');if(im)im.removeAttribute('loading');var ps=art.querySelector('.sp');if(ps)spPlay(ps,true);
+      var old=art.querySelector('.sp');if(old)spStop(old);var ar=c.querySelector('.art');art.innerHTML=ar.innerHTML;var fx=ar.className.match(/\bfx-\w+/);art.className='vd-art'+(fx?' '+fx[0]:'');var im=art.querySelector('img');if(im)im.removeAttribute('loading');var ps=art.querySelector('.sp');if(ps){var iw=ps.parentNode;iw.classList.remove('ready');var st=iw.querySelector('.st');if(st)st.removeAttribute('loading');spLoad(ps,function(){if(art.contains(ps))spPlay(ps,true)})}
       tEl.textContent=txt(c,'.f2 .vn');dEl.textContent=txt(c,'.f2 .dl');
       minEl.textContent=txt(c,'.f2 [data-k="min"] .v');limEl.textContent=txt(c,'.f2 [data-k="lim"] .v');
       cnt.textContent=(cur+1)+'/'+cards.length;
@@ -858,8 +863,8 @@
     dv.style.cssText='position:fixed;left:8px;bottom:8px;z-index:2147483647;max-width:92vw;background:#061a45;color:#fff;font:600 11px/1.5 monospace;padding:10px 12px;border-radius:10px;white-space:pre-wrap';
     function paint(){
       var t=$('#cb-steps-track');
-      var s0=$('#cb-vgrid .sp');
-      dv.textContent='ver: v1.8.4\nsprite: '+(s0?('img '+s0._ok+' | pos '+s0.style.backgroundPosition):'none')+'\nreduce-motion: '+(window.matchMedia('(prefers-reduced-motion: reduce)').matches?'BAT':'tat')+
+      var s0=$('#cb-vd-art .sp')||$('#cb-vgrid .sp');
+      dv.textContent='ver: v1.8.5\nsprite: '+(s0?('ready '+s0._ready+' | pos '+s0.style.backgroundPosition):'none')+'\nreduce-motion: '+(window.matchMedia('(prefers-reduced-motion: reduce)').matches?'BAT':'tat')+
         '\nhover:none: '+window.matchMedia('(hover:none)').matches+
         '\ndialog.showModal: '+(typeof (document.createElement('dialog').showModal)==='function')+
         '\nmq<=560: '+window.matchMedia('(max-width:560px)').matches+
