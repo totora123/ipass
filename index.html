@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f2f6ff">
+<style>html,body{margin:0;padding:0}</style>
+<title>Giao dịch liền tay, nhận ngay quà khủng | HLB Connect x IPASS</title>
+<meta name="description" content="Tiết kiệm đến 870.000đ khi thanh toán vé máy bay, khách sạn, taxi, eSIM, nạp data và nhiều dịch vụ khác qua IPASS trên HLB Connect. 26/11/2026 – 23/02/2027.">
+</head>
+<body>
+<!--AEM-START-->
+<!--
+  ===== HLB Connect x IPASS "Giao dich lien tay - Nhan ngay qua khung" | v1.8.1 =====
+  CAN THAY TRUOC KHI GO-LIVE (tim theo tu khoa):
+  1. __HEAD_BANNER__ : thay khoi .ph trong #cb-hero bang <picture> mau ngay ben duoi no.
+     Desktop 2400x900, mobile 1080x1350.
+  2. __STEP_IMG__   : 3 khung dien thoai o muc 3 buoc. Dung anh chup man hinh app (chua co khung),
+     ty le khoang 9:19.5. Buoc 3 co 2 man hinh thi ghep thanh 1 anh hoac chon man hinh chon voucher.
+  3. __VOUCHER_IMG__: moi the voucher dang dung minh hoa SVG flat. Muon thay anh 3D thi thay
+     noi dung <span class="art"> bang <img> (anh vuong, nen trong suot), xem mau o the dau tien.
+  4. __TNC_PDF__    : link PDF the le tren DAM (dang root-relative /content/dam/...).
+  5. Link app: https://abr.ge/75p5yda (nut voucher, nut buoc, sticky, App Store, Google Play).
+  6. Anh tren DAM dung duong dan root-relative /content/dam/... nen chi hien tren hlbank.com.vn.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@700;800;900&family=Roboto:wght@400;500;700;800;900&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+#hlbcb{
+  --navy:#061a45; --navy2:#0b2f78; --navy3:#0a2a66;
+  --blue:#1657d6; --blue-br:#2f7bff; --sky:#63a4ff;
+  --red:#e4002b;  --red-br:#ff3355;
+  --gold:#ffb020; --gold2:#ffd36b;
+  --green:#12a350; --green2:#0e9f6e; --green3:#34d399;
+  --amber-bg:#fff6e6; --amber-border:#f3ddad;
+  --ink:#08132e; --slate:#33425f; --slate2:#4a5774;
+  --paper:#f6f9ff; --paper2:#eef4ff; --line:rgba(11,47,120,.10);
+  --r:20px; --r-lg:28px; --r-xl:38px;
+  --sh-sm:0 5px 10px rgba(6,26,69,.08);
+  --sh:0 5px 10px rgba(6,26,69,.14);
+  --sh-lg:0 15px 25px rgba(6,26,69,.24);
+  --maxw:1200px; --ease:cubic-bezier(.22,.61,.36,1);
+  --ff:"Roboto",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --fd:"Roboto",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --fh:"Noto Sans","Roboto",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+#hlbcb{
+  box-sizing:border-box;margin:0;padding:0;font-family:var(--ff);color:var(--ink);line-height:1.6;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-x:clip;
+  background-color:#f2f6ff;position:relative;isolation:isolate;z-index:0;
+  background-image:
+    radial-gradient(rgba(11,47,120,.045) 1px,transparent 1px),
+    radial-gradient(60% 50% at 15% 8%,rgba(47,123,255,.14),transparent 60%),
+    radial-gradient(50% 45% at 88% 6%,rgba(228,0,43,.10),transparent 60%),
+    radial-gradient(55% 55% at 92% 72%,rgba(99,164,255,.12),transparent 62%),
+    radial-gradient(60% 50% at 6% 80%,rgba(22,87,214,.09),transparent 60%),
+    linear-gradient(180deg,#f2f6ff,#f8fbff 40%,#f2f6ff);
+  background-size:24px 24px,auto,auto,auto,auto,auto;
+  background-attachment:fixed,fixed,fixed,fixed,fixed,fixed;
+}
+#hlbcb *{box-sizing:border-box;margin:0;padding:0}
+#hlbcb img{max-width:100%;display:block}
+#hlbcb a{text-decoration:none;color:inherit}
+#hlbcb button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;font-size:inherit;line-height:inherit;text-align:inherit}
+#hlbcb a,#hlbcb button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#hlbcb :focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:10px}
+#hlbcb .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#hlbcb .nb{white-space:nowrap}
+#hlbcb .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px;position:relative;z-index:2}
+#hlbcb .sec{padding:92px 0;position:relative}
+
+/* ---------- type ---------- */
+#hlbcb h3,#hlbcb h4{font-family:var(--fd);letter-spacing:-.02em;line-height:1.26;font-weight:900}
+#hlbcb h1,#hlbcb h2,#hlbcb .h-sec{font-family:var(--fh);letter-spacing:-.018em;line-height:1.3;font-weight:900;text-wrap:balance}
+#hlbcb .h-sec{font-size:clamp(1.55rem,3.75vw,2.5rem)}
+#hlbcb .h-fit .ln{white-space:nowrap}
+#hlbcb .h-fit .ln.b{display:block}
+@media(max-width:760px){#hlbcb .h-fit .ln{display:block}#hlbcb .h-fit{font-size:min(1.6rem,5.8vw)}}
+#hlbcb .grad-tx{
+  background:linear-gradient(100deg,var(--navy),var(--blue) 55%,var(--blue-br));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  padding:.2em 0 .22em;margin:-.2em 0 -.22em;
+}
+#hlbcb .lead{font-size:clamp(1.02rem,1.7vw,1.16rem);color:var(--slate);font-weight:500;line-height:1.65;text-wrap:pretty}
+#hlbcb .lead b{color:var(--navy);font-weight:700}
+#hlbcb .head{max-width:820px;margin:0 auto 46px;text-align:center}
+#hlbcb .head .lead{margin-top:14px}
+#hlbcb .head.wide{max-width:1152px}
+@media(min-width:1200px){#hlbcb .lead.one{white-space:nowrap}}
+
+/* ---------- buttons ---------- */
+#hlbcb .btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--ff);
+  font-weight:800;font-size:1.02rem;line-height:1.2;padding:16px 28px;border-radius:999px;white-space:nowrap;
+  transition:transform .2s var(--ease),box-shadow .2s var(--ease);
+}
+#hlbcb .btn svg{width:19px;height:19px;flex:none;transition:transform .2s var(--ease)}
+#hlbcb .btn-red{color:#fff;background:linear-gradient(120deg,var(--red),var(--red-br));box-shadow:0 5px 10px rgba(228,0,43,.34)}
+#hlbcb .btn-red:hover{transform:translateY(-3px);box-shadow:0 15px 25px rgba(228,0,43,.42)}
+#hlbcb .btn-red:hover svg{transform:translateX(3px)}
+#hlbcb .btn-red:active{transform:translateY(-1px)}
+#hlbcb .btn-lg{font-size:1.1rem;padding:18px 34px}
+
+/* ============================================================
+   1. HERO
+   ============================================================ */
+#hlbcb .hero{padding:30px 0 0}
+#hlbcb .banner{position:relative;max-width:1240px;margin:0 auto;border-radius:var(--r-xl);overflow:hidden;box-shadow:var(--sh-lg);border:1px solid rgba(255,255,255,.6);background:var(--paper2)}
+#hlbcb .banner img{width:100%;height:auto;display:block;aspect-ratio:2400/900;object-fit:cover}
+#hlbcb .banner .ph{aspect-ratio:2400/900}
+@media(max-width:700px){#hlbcb .banner img,#hlbcb .banner .ph{aspect-ratio:1080/1350}}
+/* khung trong - xoa khi co anh */
+#hlbcb .ph{
+  width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:20px;
+  background:repeating-linear-gradient(135deg,rgba(11,47,120,.035) 0 14px,transparent 14px 28px),linear-gradient(150deg,#e9f0ff,#f6f9ff);
+  border:2px dashed rgba(11,47,120,.18);border-radius:inherit;color:var(--slate2);
+}
+#hlbcb .ph b{font-family:var(--fd);font-weight:900;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+#hlbcb .ph span{font-size:.86rem;font-weight:500;line-height:1.5;max-width:520px}
+#hlbcb .ph em{font-style:normal;font-family:var(--fh);font-weight:900;color:var(--navy2);font-size:clamp(1rem,2.4vw,1.6rem);line-height:1.3}
+
+#hlbcb .hero-cta{max-width:980px;margin:40px auto 0;text-align:center}
+#hlbcb .hero-cta .sub{max-width:760px;margin:0 auto;font-size:clamp(1.02rem,1.6vw,1.14rem);color:var(--slate);font-weight:500;line-height:1.62;text-wrap:pretty}
+#hlbcb .hero-cta .sub b{color:var(--navy);font-weight:700}
+#hlbcb .meta{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:26px auto 0;max-width:900px;text-align:left;
+  background:rgba(255,255,255,.86);border:1px solid rgba(255,255,255,.9);border-radius:24px;box-shadow:var(--sh-sm);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+}
+#hlbcb .mi{display:flex;gap:14px;align-items:flex-start;padding:18px 22px;min-width:0}
+#hlbcb .mi+.mi{border-left:1px solid var(--line)}
+#hlbcb .mi .ic{width:42px;height:42px;border-radius:14px;flex:none;display:grid;place-items:center;color:var(--blue);background:var(--paper2)}
+#hlbcb .mi.g .ic{color:var(--green2);background:rgba(18,163,80,.10)}
+#hlbcb .mi .ic svg{width:21px;height:21px}
+#hlbcb .mi .k{display:block;font-size:.74rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--slate2)}
+#hlbcb .mi .v{display:block;margin-top:2px;font-size:.98rem;font-weight:600;color:var(--navy);line-height:1.5}
+#hlbcb .mi .v b{font-weight:800}
+#hlbcb .tb .meta{grid-template-columns:repeat(2,minmax(0,1fr));margin:0 0 16px;max-width:none;box-shadow:none;background:var(--paper);border:1px solid var(--line);-webkit-backdrop-filter:none;backdrop-filter:none;border-radius:18px}
+#hlbcb .tb .mi{padding:14px 16px 14px 48px;position:relative}
+#hlbcb .tb .mi::before{content:"";position:absolute;left:16px;top:16px;width:22px;height:22px;border-radius:7px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231657d6' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat;box-shadow:var(--sh-sm)}
+#hlbcb .tb .mi+.mi{border-left:1px solid var(--line);border-top:0}
+@media(max-width:760px){#hlbcb .tb .meta{grid-template-columns:minmax(0,1fr)}#hlbcb .tb .mi+.mi{border-left:0;border-top:1px solid var(--line)}}
+#hlbcb .tb .mi .ic{background:#fff;box-shadow:var(--sh-sm)}
+
+/* ============================================================
+   2. VOUCHER - bo suu tap 8 the
+   ============================================================ */
+#hlbcb .vgrid{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 24px;max-width:1100px;margin:0 auto}
+#hlbcb .vgrid li{min-width:0;display:flex}
+#hlbcb .vc{
+  --notch:170px;
+  position:relative;width:100%;min-height:212px;display:grid;grid-template-columns:var(--notch) minmax(0,1fr);
+  background:rgba(255,255,255,.95);border:1px solid rgba(255,255,255,.9);border-radius:24px;
+  box-shadow:0 5px 10px rgba(6,26,69,.09);text-align:left;color:var(--ink);
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease);
+}
+#hlbcb .vc::before,#hlbcb .vc::after{
+  content:"";position:absolute;left:calc(var(--notch) - 10px);width:20px;height:20px;border-radius:50%;
+  background:#f2f6ff;box-shadow:inset 0 0 0 1px rgba(11,47,120,.06);z-index:2;
+}
+#hlbcb .vc::before{top:-11px}
+#hlbcb .vc::after{bottom:-11px}
+#hlbcb .vc .art{position:relative;display:grid;place-items:center;border-radius:23px 0 0 23px;overflow:hidden}
+#hlbcb .vc .art svg{width:108px;height:108px;transition:transform .45s var(--ease)}
+#hlbcb .vc .art .iw{display:block;width:138px;height:138px;transition:transform .45s var(--ease)}
+#hlbcb .vc .art img{width:100%;height:100%;object-fit:contain;transform-origin:50% 60%}
+#hlbcb .vc .vb{display:grid;align-items:center;padding:20px 22px 20px 26px;border-left:2px dashed rgba(11,47,120,.15);min-width:0}
+#hlbcb .vc .face{grid-area:1/1;min-width:0;transition:opacity .28s var(--ease),transform .28s var(--ease)}
+#hlbcb .vc .f2{opacity:0;transform:translateY(10px);pointer-events:none}
+#hlbcb .vn{display:block;font-family:var(--fd);font-weight:800;font-size:1.08rem;color:var(--navy);line-height:1.32}
+#hlbcb .vd{display:block;margin-top:6px;font-family:var(--fh);font-weight:900;font-size:clamp(1.28rem,2.1vw,1.62rem);letter-spacing:-.02em;line-height:1.28;color:var(--navy2)}
+#hlbcb .more{display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:6px 12px 6px 14px;border-radius:999px;font-size:.82rem;font-weight:700;color:var(--blue);background:var(--paper2);transition:background .25s,color .25s}
+#hlbcb .more svg{width:14px;height:14px}
+#hlbcb .f2 .vn{font-size:1.1rem}
+#hlbcb .dl{display:block;margin-top:4px;font-weight:800;font-size:1.1rem;color:var(--blue);line-height:1.35}
+#hlbcb .dr{display:block;margin-top:6px;font-size:1rem;font-weight:500;color:var(--slate);line-height:1.45}
+#hlbcb .dr b{color:var(--navy);font-weight:700}
+#hlbcb .hint{display:inline-flex;margin-top:10px;font-size:.92rem;font-weight:800;color:var(--blue)}
+
+/* nen minh hoa tung the */
+#hlbcb .a1 .art,#hlbcb .vd-stage.a1{background:linear-gradient(160deg,rgba(99,164,255,.30),#eef4ff)}
+#hlbcb .a2 .art,#hlbcb .vd-stage.a2{background:linear-gradient(160deg,rgba(255,211,107,.42),#fff8ea)}
+#hlbcb .a3 .art,#hlbcb .vd-stage.a3{background:linear-gradient(160deg,rgba(52,211,153,.28),#f0fbf5)}
+#hlbcb .a4 .art,#hlbcb .vd-stage.a4{background:linear-gradient(160deg,rgba(22,87,214,.16),#eef4ff)}
+#hlbcb .a5 .art,#hlbcb .vd-stage.a5{background:linear-gradient(160deg,#fff2d6,#fff8ea)}
+#hlbcb .a6 .art,#hlbcb .vd-stage.a6{background:linear-gradient(160deg,rgba(47,123,255,.18),#f6f9ff)}
+#hlbcb .a7 .art,#hlbcb .vd-stage.a7{background:linear-gradient(160deg,rgba(18,163,80,.18),#f0fbf5)}
+#hlbcb .a8 .art,#hlbcb .vd-stage.a8{background:linear-gradient(160deg,rgba(99,164,255,.24),#eef4ff)}
+
+/* the gia tri cao nhat: vien vang */
+#hlbcb .vc.top{border-color:rgba(255,176,32,.45);box-shadow:0 5px 10px rgba(214,140,0,.20)}
+#hlbcb .vc.top .vd{color:#c97a00}
+#hlbcb .vc.top::before,#hlbcb .vc.top::after{box-shadow:inset 0 0 0 1px rgba(255,176,32,.35)}
+
+@media(hover:hover) and (pointer:fine){
+  #hlbcb .vc:hover{transform:translateY(-6px);box-shadow:0 15px 25px rgba(6,26,69,.16)}
+  #hlbcb .vc.top:hover{box-shadow:0 15px 25px rgba(214,140,0,.28)}
+  #hlbcb .vc:hover .art .iw{transform:scale(1.06)}
+  #hlbcb .vc:hover .f1{opacity:0;transform:translateY(-10px)}
+  #hlbcb .vc:hover .f2{opacity:1;transform:none}
+}
+#hlbcb .vc:focus-visible{outline-offset:4px;border-radius:24px}
+#hlbcb .vc:focus-visible .f1{opacity:0;transform:translateY(-10px)}
+#hlbcb .vc:focus-visible .f2{opacity:1;transform:none}
+#hlbcb .vtip{margin:26px auto 0;text-align:center;font-size:.92rem;font-weight:500;color:var(--slate2);display:flex;align-items:center;justify-content:center;gap:8px}
+#hlbcb .vtip svg{width:18px;height:18px;color:var(--blue);flex:none}
+@media(max-width:560px){#hlbcb .vtip{display:block;padding:0 12px;line-height:1.55}#hlbcb .vtip svg{display:inline-block;vertical-align:-3px;margin-right:6px}}
+
+/* ---------- chuyen dong icon (hover the, lien tuc trong popup) ---------- */
+@keyframes hlb-fly{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(7px,-9px) rotate(-5deg)}}
+@keyframes hlb-ring{0%,100%{transform:rotate(0) scale(1)}25%{transform:rotate(-5deg) scale(1.03)}75%{transform:rotate(5deg) scale(1.03)}}
+@keyframes hlb-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes hlb-drive{0%,100%{transform:translateX(0) rotate(0)}25%{transform:translateX(-6px) rotate(-1.6deg)}75%{transform:translateX(6px) rotate(1.2deg)}}
+@keyframes hlb-tilt{0%,100%{transform:rotate(0) scale(1)}50%{transform:rotate(-7deg) scale(1.05)}}
+@keyframes hlb-sway{0%,100%{transform:rotate(0)}50%{transform:rotate(4deg) translateY(-4px)}}
+#hlbcb .vd-art.fx-still img{animation:hlb-bob 2.2s ease-in-out infinite}
+
+/* ---------- sprite sheet: icon tu video (dung yen o khung cuoi, hover chay 1 luot, popup lap) ---------- */
+#hlbcb .sp{display:block;width:100%;height:100%;background-repeat:no-repeat;background-size:2000% 100%;background-position:100% 0}
+@keyframes hlb-sp{from{background-position:0 0}to{background-position:100% 0}}
+@keyframes hlb-sp-loop{0%{background-position:0 0;animation-timing-function:steps(20,jump-none)}62%,100%{background-position:100% 0}}
+@media(hover:hover) and (pointer:fine){
+  #hlbcb .vc:hover .has-sp .sp{animation:hlb-sp 1.45s steps(20,jump-none) both}
+  #hlbcb .vc:hover .has-sp .iw{transform:none}
+}
+#hlbcb .vd-art .sp{animation:hlb-sp-loop 2.4s infinite}
+
+/* ---------- popup voucher ---------- */
+#hlbcb .vdlg{
+  position:fixed;inset:0;margin:auto;padding:0;border:0;background:transparent;color:var(--ink);
+  width:min(470px,calc(100vw - 32px));max-width:none;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);
+  overflow:visible;font-family:var(--ff);line-height:1.6;
+}
+#hlbcb .vdlg:not([open]){display:none}
+#hlbcb .vdlg::backdrop{background:rgba(6,26,69,.55);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+#hlbcb .vd-wrap{filter:drop-shadow(0 15px 25px rgba(6,26,69,.24))}
+#hlbcb .vdlg[open] .vd-wrap{animation:hlbpop .34s var(--ease)}
+@keyframes hlbpop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+#hlbcb .vd-card{
+  --cut:228px;position:relative;background:#fff;border-radius:28px;overflow:hidden;
+  max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain;
+  -webkit-mask:radial-gradient(circle 12px at 0 var(--cut),transparent 97%,#000 100%) left/51% 100% no-repeat,radial-gradient(circle 12px at 100% var(--cut),transparent 97%,#000 100%) right/51% 100% no-repeat;
+          mask:radial-gradient(circle 12px at 0 var(--cut),transparent 97%,#000 100%) left/51% 100% no-repeat,radial-gradient(circle 12px at 100% var(--cut),transparent 97%,#000 100%) right/51% 100% no-repeat;
+}
+#hlbcb .vd-stage{height:var(--cut);display:grid;place-items:center;position:relative}
+#hlbcb .vd-art{display:block;width:200px;height:200px}
+#hlbcb .vd-art .iw{display:block;width:100%;height:100%}
+#hlbcb .vd-art img{width:100%;height:100%;object-fit:contain;transform-origin:50% 60%}
+#hlbcb .vd-x{
+  position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,255,255,.92);color:var(--navy);box-shadow:var(--sh-sm);z-index:2;transition:transform .2s var(--ease)
+}
+#hlbcb .vd-x:hover{transform:rotate(90deg)}
+#hlbcb .vd-x svg{width:18px;height:18px}
+#hlbcb .vd-body{padding:26px 28px 22px;border-top:2px dashed rgba(11,47,120,.15)}
+#hlbcb .vd-k{font-size:.74rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--slate2)}
+#hlbcb .vd-t{font-size:1.5rem;color:var(--navy);line-height:1.3}
+#hlbcb .vd-d{margin-top:6px;font-family:var(--fh);font-weight:900;font-size:1.75rem;line-height:1.3;letter-spacing:-.02em;color:var(--blue)}
+#hlbcb .vd-rows{margin-top:16px;border-radius:18px;background:var(--paper);border:1px solid var(--line)}
+#hlbcb .vd-row{display:flex;gap:14px;align-items:center;padding:15px 16px}
+#hlbcb .vd-row+.vd-row{border-top:1px solid var(--line)}
+#hlbcb .vd-row .ic{width:42px;height:42px;border-radius:11px;flex:none;display:grid;place-items:center;background:#fff;color:var(--blue);box-shadow:var(--sh-sm)}
+#hlbcb .vd-row .ic svg{width:17px;height:17px}
+#hlbcb .vd-row dt{font-size:.95rem;font-weight:700;color:var(--slate2)}
+#hlbcb .vd-row dd{font-size:1.14rem;font-weight:800;color:var(--navy);line-height:1.45}
+#hlbcb .vd-cta{display:flex;width:100%;margin-top:20px;font-size:1.1rem;padding:17px 28px}
+#hlbcb .vd-nav{display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+#hlbcb .vd-nav button{display:inline-flex;align-items:center;gap:6px;padding:10px 12px;border-radius:999px;font-size:1rem;font-weight:700;color:var(--blue);transition:background .2s}
+#hlbcb .vd-nav button:hover{background:var(--paper2)}
+#hlbcb .vd-nav svg{width:16px;height:16px}
+#hlbcb .vd-nav .cnt{font-size:.95rem;font-weight:700;color:var(--slate2);font-variant-numeric:tabular-nums}
+
+/* ============================================================
+   3. 3 BUOC
+   ============================================================ */
+#hlbcb .steps-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px;max-width:1080px;margin:0 auto}
+#hlbcb .sdots{display:none;justify-content:center;gap:9px;margin-top:18px}
+#hlbcb .sd{padding:0;width:9px;height:9px;border-radius:50%;background:rgba(11,47,120,.18);transition:background .4s,width .4s}
+#hlbcb .sd{position:relative}
+#hlbcb .sd::after{content:"";position:absolute;inset:-9px -4px}
+#hlbcb .sd.on{background:linear-gradient(120deg,var(--red),var(--red-br));width:26px;border-radius:999px}
+#hlbcb .stepcol{text-align:center;min-width:0}
+#hlbcb .stepimg{position:relative;display:inline-block;height:400px;margin:0 auto 24px;vertical-align:top;transition:transform .3s var(--ease)}
+#hlbcb .stepimg img{height:100%;width:auto;max-width:none;display:block}
+#hlbcb .stepnum{position:absolute;top:-10px;left:-12px;z-index:6;width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--red),var(--red-br));color:#fff;display:grid;place-items:center;font-family:var(--fd);font-weight:900;font-size:1.08rem;box-shadow:0 5px 10px rgba(228,0,43,.4)}
+#hlbcb .stepcol h3{font-size:1.14rem;color:var(--navy);margin-bottom:8px}
+#hlbcb .stepcol p{font-size:.96rem;color:var(--slate);max-width:300px;margin:0 auto;font-weight:500;line-height:1.6;text-wrap:pretty}
+#hlbcb .stepcol p b{color:var(--navy);font-weight:700}
+@media(hover:hover) and (pointer:fine){#hlbcb .stepcol:hover .stepimg{transform:translateY(-8px)}}
+#hlbcb .steps-cta{display:flex;justify-content:center;margin-top:40px}
+
+/* ============================================================
+   4. DIEU KIEN
+   ============================================================ */
+#hlbcb .terms-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;max-width:1000px;margin:0 auto}
+#hlbcb .tb{
+  background:rgba(255,255,255,.86);border:1px solid rgba(255,255,255,.9);border-radius:24px;padding:28px 30px;
+  box-shadow:var(--sh-sm);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);min-width:0;
+}
+#hlbcb .tb h3{font-size:1.16rem;display:flex;align-items:center;gap:12px;margin-bottom:16px;color:var(--navy)}
+#hlbcb .tb h3::before{content:"";width:5px;height:20px;border-radius:3px;background:linear-gradient(180deg,var(--blue-br),var(--navy2));flex:none}
+#hlbcb .tb.imp h3::before{background:linear-gradient(180deg,var(--red-br),var(--red))}
+#hlbcb .tb h3 .ic{display:none}
+#hlbcb .tb h3 .ic{width:36px;height:36px;border-radius:12px;flex:none;display:grid;place-items:center;color:var(--blue);background:var(--paper2)}
+#hlbcb .tb h3 .ic svg{width:19px;height:19px}
+#hlbcb .tb ul{list-style:none;display:flex;flex-direction:column;gap:12px}
+#hlbcb .tb li{font-size:1rem;line-height:1.62;color:var(--slate);padding-left:32px;position:relative;font-weight:500;text-wrap:pretty}
+#hlbcb .tb li::before{content:"";position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:7px;background:var(--paper2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231657d6' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
+#hlbcb .tb li b{color:var(--navy);font-weight:700}
+#hlbcb .tb li small{display:block;margin-top:4px;font-size:.92rem;color:var(--slate2);font-weight:500}
+#hlbcb .tb.imp{background:linear-gradient(135deg,rgba(255,240,242,.94),rgba(255,255,255,.84));border-color:#ffd0d8}
+#hlbcb .tb.imp h3{color:var(--red)}
+#hlbcb .tb.imp h3 .ic{color:var(--red);background:rgba(228,0,43,.08)}
+#hlbcb .tb.imp li::before{background:rgba(228,0,43,.09) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e4002b' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M12 6v8M12 18.5v.1'/%3E%3C/svg%3E") center/14px no-repeat}
+#hlbcb .tb .money{color:#c97a00;font-weight:900;white-space:nowrap}
+#hlbcb .tcta{grid-column:1/-1;text-align:center;margin-top:8px}
+#hlbcb .tcta a{display:inline-flex;align-items:center;gap:9px;color:var(--blue);font-weight:700;font-size:1.02rem;border-bottom:2px solid rgba(47,123,255,.3);padding-bottom:3px;transition:border-color .2s,color .2s}
+#hlbcb .tcta a:hover{color:var(--navy2);border-color:var(--blue)}
+#hlbcb .tcta a svg{width:17px;height:17px}
+
+/* ============================================================
+   5. CTA CUOI
+   ============================================================ */
+#hlbcb .final{padding:20px 0 92px}
+#hlbcb .final .box{position:relative;background:linear-gradient(150deg,var(--navy),#0b2f78 60%,#123a8f);border-radius:36px;padding:66px 30px;text-align:center;overflow:hidden;box-shadow:var(--sh-lg)}
+#hlbcb .final .box::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:26px 26px}
+#hlbcb .final .box::after{content:"";position:absolute;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(228,0,43,.32),transparent 62%);bottom:-150px;left:-80px}
+#hlbcb .final h2{position:relative;z-index:2;color:#fff;font-size:clamp(1.46rem,4vw,2.6rem);line-height:1.32}
+#hlbcb .final p{position:relative;z-index:2;color:rgba(255,255,255,.86);font-size:1.08rem;max-width:640px;margin:16px auto 30px;font-weight:500}
+#hlbcb .store-row{position:relative;z-index:2;display:flex;gap:15px;justify-content:center;flex-wrap:wrap}
+#hlbcb .store{display:inline-flex;align-items:center;gap:11px;background:#eceef3;color:#0a1a3e;padding:14px 26px;border-radius:14px;font-weight:800;font-family:var(--fd);transition:transform .18s,box-shadow .18s}
+#hlbcb .store:hover{transform:translateY(-4px);box-shadow:0 15px 25px rgba(0,0,0,.28)}
+#hlbcb .store svg{width:28px;height:28px;flex:none}
+#hlbcb .store b{font-size:1.1rem;letter-spacing:-.01em}
+
+/* ---------- sticky ---------- */
+#hlbcb .sticky{
+  position:fixed;right:24px;bottom:170px;z-index:2147483000;display:flex;align-items:center;gap:9px;
+  padding:13px 21px 13px 14px;border-radius:999px;background:linear-gradient(135deg,var(--red),var(--red-br));
+  color:#fff;font-weight:800;font-size:.92rem;box-shadow:0 5px 10px rgba(228,0,43,.4);
+  transition:transform .2s,box-shadow .2s,opacity .3s;opacity:0;pointer-events:none;transform:translateY(10px);
+}
+#hlbcb .sticky.show{opacity:1;pointer-events:auto;transform:none}
+#hlbcb .sticky:hover{transform:translateY(-2px);box-shadow:0 15px 25px rgba(228,0,43,.45)}
+#hlbcb .sticky .ic{width:26px;height:26px;border-radius:8px;background:#fff;color:var(--red);display:grid;place-items:center;flex:none}
+#hlbcb .sticky .ic svg{width:16px;height:16px}
+#hlbcb .sticky span{white-space:nowrap}
+
+/* ---------- reveal ---------- */
+#hlbcb.js .rv{opacity:0;transform:translateY(26px);transition:opacity .75s var(--ease),transform .75s var(--ease)}
+#hlbcb.js .rv.in{opacity:1;transform:none}
+#hlbcb .d1{transition-delay:.08s}
+#hlbcb .d2{transition-delay:.16s}
+#hlbcb .d3{transition-delay:.24s}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media(max-width:960px){
+  #hlbcb .vgrid{max-width:720px;gap:20px 30px}
+  #hlbcb .vc{--notch:0px;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;min-height:0}
+  #hlbcb .vc::before,#hlbcb .vc::after{left:auto;top:calc(var(--ah) - 10px);bottom:auto}
+  #hlbcb .vc{--ah:140px}
+  #hlbcb .vc::before{left:-11px}
+  #hlbcb .vc::after{right:-11px}
+  #hlbcb .vc .art{height:var(--ah);border-radius:23px 23px 0 0}
+  #hlbcb .vc .art .iw{width:118px;height:118px}
+  #hlbcb .vc .vb{border-left:0;border-top:2px dashed rgba(11,47,120,.15);padding:16px 18px 18px;align-items:start}
+  #hlbcb .vc .f2{display:none}
+  #hlbcb .vc .vb{align-items:stretch}
+  #hlbcb .vc .f1{display:flex;flex-direction:column;align-items:flex-start}
+  #hlbcb .vc .f1 .more{margin-top:auto}
+  #hlbcb .vc .f1 .vd{margin-bottom:12px}
+  #hlbcb .vc:hover .f1,#hlbcb .vc:focus-visible .f1{opacity:1;transform:none}
+  #hlbcb .terms-grid{grid-template-columns:minmax(0,1fr);max-width:640px}
+  #hlbcb .steps-grid{gap:22px}
+  #hlbcb .stepimg{height:360px}
+  #hlbcb .steps-grid{gap:28px}
+}
+@media(max-width:760px){
+  #hlbcb .sec{padding:58px 0}
+  #hlbcb .final{padding:10px 0 58px}
+  #hlbcb .head{margin-bottom:32px}
+  #hlbcb .hero{padding-top:16px}
+  #hlbcb .banner{border-radius:24px}
+  #hlbcb .hero-cta{margin-top:26px}
+  #hlbcb .meta{grid-template-columns:minmax(0,1fr)}
+  #hlbcb .mi+.mi{border-left:0;border-top:1px solid var(--line)}
+  #hlbcb .mi{padding:15px 18px}
+  #hlbcb .tb{padding:24px 20px}
+  #hlbcb .sticky{right:16px;bottom:150px;padding:12px;border-radius:50%;box-shadow:0 5px 10px rgba(228,0,43,.38)}
+  #hlbcb .sticky span{display:none}
+  #hlbcb .sticky .ic{background:transparent;color:#fff;width:24px;height:24px}
+  #hlbcb .final .box{padding:46px 18px;border-radius:28px}
+  #hlbcb .final p{font-size:1rem}
+  #hlbcb .final p br{display:none}
+  #hlbcb .h-sec .nb,#hlbcb .lead .nb{white-space:normal}
+}
+@media(max-width:560px){
+  #hlbcb .wrap{padding:0 16px}
+  #hlbcb .vgrid{gap:12px}
+  #hlbcb .vc{--ah:118px;border-radius:20px}
+  #hlbcb .vc::before,#hlbcb .vc::after{display:none}
+  #hlbcb .vc .art{border-radius:19px 19px 0 0}
+  #hlbcb .vc .art .iw{width:100px;height:100px}
+  #hlbcb .vc .vb{padding:13px 12px 14px}
+  #hlbcb .vn{font-size:.9rem}
+  #hlbcb .vd{font-size:1.04rem;margin-top:4px}
+  #hlbcb .more{font-size:.74rem;padding:5px 9px 5px 11px}
+  #hlbcb .vc .f1 .vd{margin-bottom:10px}
+  #hlbcb .vd-body{padding:20px 18px 18px}
+  #hlbcb .vd-card{--cut:196px}
+  #hlbcb .vd-art{width:168px;height:168px}
+  #hlbcb .vd-t{font-size:1.32rem}
+  #hlbcb .vd-d{font-size:1.5rem}
+  /* 3 buoc: carousel CSS scroll snap */
+  #hlbcb .steps-grid{
+    display:flex;gap:0;max-width:330px;margin:0 auto;padding-top:16px;
+    overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;
+    scrollbar-width:none;-ms-overflow-style:none}
+  #hlbcb .steps-grid::-webkit-scrollbar{display:none;width:0;height:0}
+  #hlbcb .stepcol{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;padding:0 12px}
+  #hlbcb .sdots{display:flex}
+  #hlbcb .stepimg{height:380px;margin-top:6px}
+  #hlbcb .stepnum{left:-4px}
+  #hlbcb .steps-cta .btn-red{width:100%}
+  #hlbcb .store{width:min(240px,100%);justify-content:center}
+  #hlbcb .store-row{flex-direction:column;align-items:center}
+}
+@media(max-width:374px){
+  #hlbcb .final h2{font-size:1.24rem}
+  #hlbcb .vn{font-size:.84rem}
+  #hlbcb .vd{font-size:.96rem}
+}
+@media(hover:none){
+  #hlbcb *{-webkit-tap-highlight-color:transparent}
+  #hlbcb .btn-red:hover,#hlbcb .store:hover,#hlbcb .sticky:hover{transform:none}
+  #hlbcb .btn-red:hover{box-shadow:0 5px 10px rgba(228,0,43,.34)}
+  #hlbcb .sticky:hover{box-shadow:0 5px 10px rgba(228,0,43,.38)}
+  #hlbcb .store:hover{box-shadow:none}
+  #hlbcb .sticky.show:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  #hlbcb *{animation-duration:.01ms!important;transition-duration:.12s!important}
+  #hlbcb.js .rv{opacity:1;transform:none}
+  #hlbcb .art img,#hlbcb .vd-art img,#hlbcb .sp{animation:none!important}
+}
+
+/* ============================================================
+   AEM HARDENING - CSS chung cua hlbank.com.vn co the ep svg{width:100%}
+   va a{display:block}. Khoa lai bang !important.
+   ============================================================ */
+#hlbcb svg{max-width:none;flex:none}
+#hlbcb .btn svg{width:19px !important;height:19px !important;flex:none !important;max-width:none !important}
+#hlbcb .mi .ic svg{width:21px !important;height:21px !important;flex:none !important;max-width:none !important}
+#hlbcb .vc .art svg{width:108px !important;height:108px !important;flex:none !important;max-width:none !important}
+#hlbcb .more svg{width:14px !important;height:14px !important;flex:none !important;max-width:none !important}
+#hlbcb .vtip svg{width:18px !important;height:18px !important;flex:none !important;max-width:none !important}
+#hlbcb .vd-art svg{width:150px !important;height:150px !important;flex:none !important;max-width:none !important}
+#hlbcb .vd-x svg{width:18px !important;height:18px !important;flex:none !important;max-width:none !important}
+#hlbcb .vd-row .ic svg{width:21px !important;height:21px !important;flex:none !important;max-width:none !important}
+#hlbcb .vd-nav svg{width:16px !important;height:16px !important;flex:none !important;max-width:none !important}
+#hlbcb .tb h3 .ic svg{width:19px !important;height:19px !important;flex:none !important;max-width:none !important}
+#hlbcb .tcta a svg{width:17px !important;height:17px !important;flex:none !important;max-width:none !important}
+#hlbcb .store svg{width:28px !important;height:28px !important;flex:none !important;max-width:none !important}
+#hlbcb .sticky .ic svg{width:16px !important;height:16px !important;flex:none !important;max-width:none !important;display:block}
+@media(max-width:960px){#hlbcb .vc .art svg{width:100px !important;height:100px !important}}
+@media(max-width:560px){
+  #hlbcb .vc .art svg{width:84px !important;height:84px !important}
+  #hlbcb .vd-art svg{width:128px !important;height:128px !important}
+}
+#hlbcb .btn{display:inline-flex !important;align-items:center !important;flex-wrap:nowrap !important;text-align:center !important}
+#hlbcb .vd-cta{display:flex !important;width:100% !important}
+#hlbcb .store{display:inline-flex !important;align-items:center !important;flex-wrap:nowrap !important}
+#hlbcb .tcta a{display:inline-flex !important;align-items:center !important;flex-wrap:nowrap !important;width:auto !important}
+#hlbcb .sticky{display:flex !important;flex-direction:row !important;align-items:center !important;flex-wrap:nowrap !important;width:auto !important;text-align:left !important;text-decoration:none !important;line-height:1.2 !important}
+#hlbcb .sticky .ic{display:grid !important;place-items:center !important;width:26px !important;height:26px !important}
+#hlbcb .sticky span:not(.ic){display:inline !important;white-space:nowrap !important}
+@media(max-width:560px){
+  #hlbcb .tcta a{display:inline !important;border-bottom:0;text-decoration:underline;text-decoration-color:rgba(47,123,255,.35);text-underline-offset:5px;text-decoration-thickness:2px;line-height:1.6}
+  #hlbcb .tcta a svg{display:inline-block;vertical-align:-3px;margin-left:4px}
+}
+@media(max-width:760px){
+  #hlbcb a.sticky{display:none !important}
+  #hlbcb .sticky span:not(.ic){display:none !important}
+  #hlbcb .sticky .ic{width:24px !important;height:24px !important}
+}
+</style>
+
+<div id="hlbcb">
+<main>
+
+<!-- ================= 1. HERO ================= -->
+<section class="hero" id="cb-hero" aria-labelledby="cb-h1">
+  <div class="wrap">
+    <h1 class="sr" id="cb-h1">Giao dịch liền tay, nhận ngay quà khủng. Tiết kiệm đến 870.000đ khi thanh toán bằng HLB</h1>
+    <div class="banner rv">
+      <picture>
+        <source media="(max-width:700px)" srcset="assets/banner-mobile.webp">
+        <img src="assets/banner-desktop.webp" alt="Giao dịch liền tay, nhận ngay quà khủng. Tiết kiệm đến 870.000đ khi thanh toán bằng HLB" width="1223" height="459" fetchpriority="high">
+      </picture>
+    </div>
+
+    <div class="hero-cta">
+      <p class="sub rv d1">Tận hưởng hàng loạt ưu đãi hấp dẫn khi đặt vé máy bay, khách sạn, nạp data và nhiều dịch vụ khác ngay trên ứng dụng <span class="nb" translate="no">HLB Connect</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2. VOUCHER ================= -->
+<section class="sec" id="cb-voucher" aria-labelledby="cb-h-v">
+  <div class="wrap">
+    <div class="head wide rv">
+      <h2 class="h-sec grad-tx" id="cb-h-v">Trọn vẹn trải nghiệm, <span class="nb">nhẹ ví chi tiêu</span></h2>
+      <p class="lead one">Từ nhu cầu thường ngày đến các chuyến đi xa, khám phá ngay 8 ưu đãi hấp dẫn khi thanh toán trên ứng dụng <span class="nb" translate="no">HLB Connect</span></p>
+    </div>
+
+        <ul class="vgrid rv d1" id="cb-vgrid">
+
+      <li><button type="button" class="vc a1 top" aria-haspopup="dialog" data-cta="voucher-ve-quoc-te">
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-1-ve-quoc-te.webp)"></span></span></span>
+        <span class="vb">
+          <span class="face f1"><span class="vn">Vé máy bay quốc tế</span><span class="vd">GIẢM 300.000đ</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
+          <span class="face f2" aria-hidden="true"><span class="vn">Vé máy bay quốc tế</span><span class="dl">Giảm 300.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Từ 1.500.000đ</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 1 lần/ 1 khách hàng</span></span><span class="hint">Xem chi tiết</span></span>
+        </span>
+      </button></li>
+
+      <li><button type="button" class="vc a2" aria-haspopup="dialog" data-cta="voucher-ve-noi-dia">
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-2-ve-noi-dia.webp)"></span></span></span>
+        <span class="vb">
+          <span class="face f1"><span class="vn">Vé máy bay nội địa</span><span class="vd">GIẢM 50.000đ</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
+          <span class="face f2" aria-hidden="true"><span class="vn">Vé máy bay nội địa</span><span class="dl">Giảm 50.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Không quy định</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 2 lần/ khách hàng, không quá 2 lần mỗi tháng</span></span><span class="hint">Xem chi tiết</span></span>
+        </span>
+      </button></li>
+
+      <li><button type="button" class="vc a3" aria-haspopup="dialog" data-cta="voucher-esim">
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-3-esim.webp)"></span></span></span>
+        <span class="vb">
+          <span class="face f1"><span class="vn">eSIM du lịch</span><span class="vd">GIẢM 20%</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
+          <span class="face f2" aria-hidden="true"><span class="vn">eSIM du lịch</span><span class="dl">Giảm 20%, tối đa 30.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Từ 160.000đ</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 1 lần/ khách hàng</span></span><span class="hint">Xem chi tiết</span></span>
+        </span>
+      </button></li>
+
+      <li><button type="button" class="vc a4" aria-haspopup="dialog" data-cta="voucher-khach-san">
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-4-khach-san.webp)"></span></span></span>
+        <span class="vb">
+          <span class="face f1"><span class="vn">Đặt khách sạn</span><span class="vd">GIẢM 20%</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
+          <span class="face f2" aria-hidden="true"><span class="vn">Đặt khách sạn</span><span class="dl">Giảm 20%, tối đa 100.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Từ 800.000đ</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 1 lần/ khách hàng</span></span><span class="hint">Xem chi tiết</span></span>
+        </span>
+      </button></li>
+
+      <li><button type="button" class="vc a5" aria-haspopup="dialog" data-cta="voucher-taxi">
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-5-taxi.webp)"></span></span></span>
+        <span class="vb">
+          <span class="face f1"><span class="vn">Đặt taxi, xe sân bay</span><span class="vd">GIẢM 20.000đ</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
+          <span class="face f2" aria-hidden="true"><span class="vn">Đặt taxi, xe sân bay</span><span class="dl">Giảm 20.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Từ 50.000đ</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 3 lần/ khách hàng, không quá 1 lần mỗi tháng</span></span><span class="hint">Xem chi tiết</span></span>
+        </span>
+      </button></li>
+
+      <li><button type="button" class="vc a6" aria-haspopup="dialog" data-cta="voucher-xe-khach-giai-tri">
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-6-xe-khach-giai-tri.webp)"></span></span></span>
+        <span class="vb">
+          <span class="face f1"><span class="vn">Vui chơi giải trí, vé xe khách</span><span class="vd">GIẢM 10%</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
+          <span class="face f2" aria-hidden="true"><span class="vn">Vui chơi giải trí, vé xe khách</span><span class="dl">Giảm 10%, tối đa 20.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Từ 150.000đ</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 2 lần/ khách hàng</span></span><span class="hint">Xem chi tiết</span></span>
+        </span>
+      </button></li>
+
+      <li><button type="button" class="vc a7" aria-haspopup="dialog" data-cta="voucher-san-golf">
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-7-san-golf.webp)"></span></span></span>
+        <span class="vb">
+          <span class="face f1"><span class="vn">Đặt sân golf</span><span class="vd">GIẢM 200.000đ</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
+          <span class="face f2" aria-hidden="true"><span class="vn">Đặt sân golf</span><span class="dl">Giảm 200.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Từ 2.000.000đ</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 1 lần/ khách hàng</span></span><span class="hint">Xem chi tiết</span></span>
+        </span>
+      </button></li>
+
+      <li><button type="button" class="vc a8" aria-haspopup="dialog" data-cta="voucher-nap-data">
+        <span class="art has-sp" aria-hidden="true"><span class="iw"><span class="sp" style="background-image:url(assets/icon-8-nap-data.webp)"></span></span></span>
+        <span class="vb">
+          <span class="face f1"><span class="vn">Nạp data, thẻ&nbsp;điện&nbsp;thoại</span><span class="vd">GIẢM 3%</span><span class="more">Xem chi tiết <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></span>
+          <span class="face f2" aria-hidden="true"><span class="vn">Nạp data, thẻ điện thoại</span><span class="dl">Giảm 3%, tối đa 10.000đ</span><span class="dr" data-k="min"><b>Giá trị tối thiểu:</b> <span class="v">Từ 50.000đ</span></span><span class="dr" data-k="lim"><b>Giới hạn sử dụng:</b> <span class="v">Tối đa 4 lần/ khách hàng, không quá 2 lần mỗi tháng</span></span><span class="hint">Xem chi tiết</span></span>
+        </span>
+      </button></li>
+    </ul>
+    <p class="vtip rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11V5.5a2 2 0 014 0V11"/><path d="M13 9.5a2 2 0 014 0V12a7 7 0 01-7 7h-.6a5 5 0 01-4-2L3.5 14a1.8 1.8 0 012.8-2.2L9 14"/></svg>Bấm vào từng ưu đãi để xem chi tiết và sử dụng&nbsp;ngay</p>
+  </div>
+</section>
+
+<!-- ================= 3. 3 BUOC ================= -->
+<section class="sec steps" id="cb-steps" aria-labelledby="cb-h-s">
+  <div class="wrap">
+    <div class="head rv">
+      <h2 class="h-sec grad-tx h-fit" id="cb-h-s"><span class="ln b">3 bước đơn giản</span> <span class="ln b">giảm trực tiếp trên giao dịch</span></h2>
+      <p class="lead">Ưu đãi được giảm trực tiếp trên đơn hàng tại thời điểm khách hàng thanh toán trên <span class="nb" translate="no">HLB Connect</span></p>
+    </div>
+    <div class="steps-grid" id="cb-steps-track">
+      <div class="stepcol rv">
+        <div class="stepimg"><span class="stepnum">1</span>
+          <img src="assets/buoc-1.webp" alt="Bước 1: trang chủ HLB Connect, mục Quick Links" height="800" loading="lazy" decoding="async">
+        </div>
+        <h3>Truy cập HLB Connect</h3>
+        <p>Đăng nhập ứng dụng HLB Connect. Tại mục <b>Quick Links</b>, chọn <b>Dịch vụ</b> để khám phá các tiện&nbsp;ích</p>
+      </div>
+      <div class="stepcol rv d1">
+        <div class="stepimg"><span class="stepnum">2</span>
+          <img src="assets/buoc-2.webp" alt="Bước 2: danh sách dịch vụ IPASS" height="800" loading="lazy" decoding="async">
+        </div>
+        <h3>Chọn dịch vụ</h3>
+        <p>Lựa chọn dịch vụ bạn cần như vé máy bay, khách sạn, taxi, eSIM và hoàn tất các bước đặt&nbsp;mua</p>
+      </div>
+      <div class="stepcol rv d2">
+        <div class="stepimg"><span class="stepnum">3</span>
+          <img src="assets/buoc-3.webp" alt="Bước 3: chọn mã giảm giá khi thanh toán" height="800" loading="lazy" decoding="async">
+        </div>
+        <h3>Áp dụng voucher &amp; thanh toán</h3>
+        <p>Tại bước thanh toán, chọn Voucher tương ứng trong mục <b>Mã khuyến&nbsp;mãi</b></p>
+      </div>
+    </div>
+    <div class="sdots" id="cb-sdots" role="group" aria-label="Chọn bước"><button type="button" class="sd on" aria-label="Bước 1"></button><button type="button" class="sd" aria-label="Bước 2"></button><button type="button" class="sd" aria-label="Bước 3"></button></div>
+    <div class="steps-cta rv">
+      <a class="btn btn-red btn-lg js-cta" id="hlbcb-cta-steps" data-cta="apply-steps" href="https://abr.ge/75p5yda" target="_blank" rel="noopener">Sử dụng ngay ưu đãi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. DIEU KIEN ================= -->
+<section class="sec" id="cb-rules" aria-labelledby="cb-h-r">
+  <div class="wrap">
+    <div class="head rv">
+      <h2 class="h-sec grad-tx h-fit" id="cb-h-r"><span class="ln">Điều kiện &amp;</span> <span class="ln">lưu ý quan trọng</span></h2>
+    </div>
+    <div class="terms-grid">
+      <div class="tb rv">
+        <h3>Đối tượng &amp; điều kiện áp dụng</h3>
+        <div class="meta">
+          <div class="mi">
+            <span><span class="k">Thời gian</span><span class="v"><b>26/11/2026 – 23/02/2027</b> hoặc đến khi hết hạn mức&nbsp;voucher</span></span>
+          </div>
+          <div class="mi g">
+            <span><span class="k">Đối tượng</span><span class="v">Áp dụng cho khách hàng cá nhân và khách hàng chủ hộ kinh&nbsp;doanh</span></span>
+          </div>
+        </div>
+        <ul>
+          <li>Ưu đãi được áp dụng cho các dịch vụ của IPASS được tích hợp trên HLB&nbsp;Connect</li>
+          <li>Khách hàng có thể hưởng ưu đãi ở nhiều danh mục dịch vụ khác nhau trong cùng chương trình. Tổng giá trị tiền tiết kiệm lên đến <span class="money">870.000đ</span></li>
+        </ul>
+      </div>
+      <div class="tb imp rv d1">
+        <h3>Lưu ý quan trọng</h3>
+        <ul>
+          <li><b>IPASS</b> là đơn vị thực hiện khuyến mại và chịu toàn bộ chi phí giảm giá của Chương trình Khuyến mại, phối hợp triển khai với <b>Ngân hàng TNHH MTV Hong Leong Việt&nbsp;Nam</b></li>
+        </ul>
+      </div>
+      <div class="tcta rv">
+        <a class="js-cta" id="hlbcb-cta-terms" data-cta="view-terms" href="__TNC_PDF__" target="_blank" rel="noopener">Xem điều kiện &amp; điều khoản chi tiết của chương trình tại đây <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. CTA CUOI ================= -->
+<section class="final" id="cb-final" aria-labelledby="cb-h-f">
+  <div class="wrap">
+    <div class="box">
+      <h2 class="rv" id="cb-h-f"><span class="nb">Ngân hàng HLB</span><br><span class="nb">Đồng hành mọi trải nghiệm</span></h2>
+      <p class="rv d1"><span class="nb">Tải app HLB Connect</span> và <span class="nb">mở tài khoản HLB</span> ngay <br>để nhận <span class="nb">hàng ngàn ưu đãi hấp dẫn</span></p>
+      <div class="store-row rv d1">
+        <a class="store js-cta" href="https://abr.ge/75p5yda" target="_blank" rel="noopener" id="hlbcb-cta-appstore" data-cta="download-hlbconnect-ios"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.9c0-2 1.6-3 1.7-3-.9-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.3 0-2.6.8-3.3 2-1.4 2.5-.4 6.1 1 8.1.7 1 1.5 2.1 2.5 2 1-.1 1.4-.6 2.6-.6s1.5.6 2.6.6c1.1 0 1.8-1 2.4-2 .8-1.1 1.1-2.2 1.1-2.3 0 0-2.1-.8-2.1-3.2zM14.5 6.9c.5-.7.9-1.6.8-2.6-.8 0-1.8.5-2.4 1.2-.5.6-1 1.6-.8 2.5.9.1 1.8-.4 2.4-1.1z"/></svg><b>App Store</b></a>
+        <a class="store js-cta" href="https://abr.ge/75p5yda" target="_blank" rel="noopener" id="hlbcb-cta-googleplay" data-cta="download-hlbconnect-android"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.2 2.6c-.3.3-.4.7-.4 1.2v16.4c0 .5.1.9.4 1.2l9.2-9.4-9.2-9.4zm10.5 8.1l2.6-2.7L6 1.6c-.4-.2-.8-.3-1.1-.2l9.8 9.3zm0 2.6L4.9 22.6c.3.1.7 0 1.1-.2l11.3-6.4-2.6-2.7zm5.6-3.1l-2.3-1.3-2.9 3 2.9 3 2.3-1.3c1-.6 1-2.8 0-3.4z"/></svg><b>Google Play</b></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<a class="sticky js-cta" id="hlbcb-cta-sticky" data-cta="apply-sticky" href="https://abr.ge/75p5yda" target="_blank" rel="noopener" aria-label="Sử dụng ngay ưu đãi trên HLB Connect">
+  <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4l-7.2 7.2a2 2 0 01-2.8 0L3 13V3h10l7.6 7.6a2 2 0 010 2.8z"/><circle cx="7.8" cy="7.8" r="1.3"/></svg></span>
+  <span>Sử dụng ngay ưu đãi</span>
+</a>
+
+<!-- ================= POPUP VOUCHER ================= -->
+<dialog class="vdlg" id="cb-vdlg" aria-labelledby="cb-vd-t">
+  <div class="vd-wrap">
+    <div class="vd-card">
+      <button type="button" class="vd-x" id="cb-vd-x" aria-label="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="vd-stage" id="cb-vd-stage"><span class="vd-art" id="cb-vd-art" aria-hidden="true"></span></div>
+      <div class="vd-body">
+        <h3 class="vd-t" id="cb-vd-t"></h3>
+        <p class="vd-d" id="cb-vd-d"></p>
+        <dl class="vd-rows">
+          <div class="vd-row"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5A2.5 2.5 0 015.5 6H18a2 2 0 012 2v1"/><rect x="3" y="8.5" width="18" height="11.5" rx="2.5"/><path d="M16.6 14.3h2.1"/></svg></span><div><dt>Giá trị tối thiểu</dt><dd id="cb-vd-min"></dd></div></div>
+          <div class="vd-row"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 11-2.3-5.7"/><path d="M20 4v4h-4"/><path d="M12 8v4l2.6 1.6"/></svg></span><div><dt>Giới hạn sử dụng</dt><dd id="cb-vd-lim"></dd></div></div>
+        </dl>
+        <a class="btn btn-red vd-cta js-cta" id="cb-vd-cta" data-cta="apply-voucher" href="https://abr.ge/75p5yda" target="_blank" rel="noopener">Sử dụng ngay <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="vd-nav">
+          <button type="button" id="cb-vd-prev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Ưu đãi trước</button>
+          <span class="cnt" id="cb-vd-cnt" aria-live="polite"></span>
+          <button type="button" id="cb-vd-next">Ưu đãi tiếp<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</dialog>
+</div>
+
+<script>
+(function(){
+  var W=document.getElementById('hlbcb');if(!W)return;
+  W.classList.add('js');
+  function $(s){return W.querySelector(s)}
+  function $$(s){return Array.prototype.slice.call(W.querySelectorAll(s))}
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- reveal ---------- */
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -6% 0px'}):null;
+  $$('.rv').forEach(function(el){if(io)io.observe(el);else el.classList.add('in')});
+
+  /* ---------- popup voucher ---------- */
+  (function(){
+    var dlg=$('#cb-vdlg'),cards=$$('#cb-vgrid .vc');
+    if(!dlg||!cards.length)return;
+    var stage=$('#cb-vd-stage'),art=$('#cb-vd-art'),tEl=$('#cb-vd-t'),dEl=$('#cb-vd-d'),
+        minEl=$('#cb-vd-min'),limEl=$('#cb-vd-lim'),cnt=$('#cb-vd-cnt'),cta=$('#cb-vd-cta');
+    var cur=0,opener=null,canModal=typeof dlg.showModal==='function';
+    function txt(c,s){var e=c.querySelector(s);return e?e.textContent.trim():''}
+    function fill(i){
+      cur=(i+cards.length)%cards.length;var c=cards[cur];
+      var m=c.className.match(/\ba\d\b/);stage.className='vd-stage'+(m?' '+m[0]:'');
+      var ar=c.querySelector('.art');art.innerHTML=ar.innerHTML;var fx=ar.className.match(/\bfx-\w+/);art.className='vd-art'+(fx?' '+fx[0]:'');var im=art.querySelector('img');if(im)im.removeAttribute('loading');
+      tEl.textContent=txt(c,'.f2 .vn');dEl.textContent=txt(c,'.f2 .dl');
+      minEl.textContent=txt(c,'.f2 [data-k="min"] .v');limEl.textContent=txt(c,'.f2 [data-k="lim"] .v');
+      cnt.textContent=(cur+1)+'/'+cards.length;
+      cta.setAttribute('data-cta','apply-'+(c.getAttribute('data-cta')||'voucher'));
+    }
+    function open(i,from){
+      fill(i);opener=from||null;
+      if(canModal){dlg.showModal()}else{dlg.setAttribute('open','')}
+      document.documentElement.style.overflow='hidden';
+    }
+    function close(){if(canModal&&dlg.open){dlg.close()}else{dlg.removeAttribute('open');onClose()}}
+    function onClose(){document.documentElement.style.overflow='';if(opener&&opener.focus)opener.focus({preventScroll:true})}
+    dlg.addEventListener('close',onClose);
+    cards.forEach(function(c,i){c.addEventListener('click',function(){open(i,c)})});
+    $('#cb-vd-x').addEventListener('click',close);
+    $('#cb-vd-prev').addEventListener('click',function(){fill(cur-1)});
+    $('#cb-vd-next').addEventListener('click',function(){fill(cur+1)});
+    dlg.addEventListener('click',function(e){if(e.target===dlg)close()});
+    dlg.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'){fill(cur+1)}else if(e.key==='ArrowLeft'){fill(cur-1)}
+      else if(e.key==='Escape'&&!canModal){close()}
+    });
+  })();
+
+  /* ---------- 3 buoc: carousel CSS scroll snap (<=560px) ----------
+     Vuot tay native. Tu chuyen slide bang rAF va tat snap khi dang chay
+     (WebKit huy scrollTo smooth tren container snap mandatory). */
+  (function(){
+    var sc=$('#cb-steps-track'),dots=$('#cb-sdots');
+    if(!sc||!dots)return;
+    var mq=window.matchMedia('(max-width: 560px)');
+    var slides=$$('#cb-steps-track .stepcol'),ds=$$('#cb-sdots .sd');
+    var idx=0,timer=null,resumeAt=0,rafS=0,rafA=0,inView=true,animating=false;
+    function width(){return sc.clientWidth||Math.round(sc.getBoundingClientRect().width)}
+    function paintDots(n){if(n===idx)return;idx=n;ds.forEach(function(x,i){x.classList.toggle('on',i===n);x.setAttribute('aria-current',i===n?'step':'false')})}
+    sc.addEventListener('scroll',function(){
+      if(rafS)return;
+      rafS=requestAnimationFrame(function(){rafS=0;var w=width();if(!w)return;
+        paintDots(Math.max(0,Math.min(slides.length-1,Math.round(sc.scrollLeft/w))))});
+    },{passive:true});
+    function restoreSnap(){sc.style.scrollSnapType=''}
+    function stopAnim(){if(rafA){cancelAnimationFrame(rafA);rafA=0}animating=false;restoreSnap()}
+    function animateTo(n){
+      n=Math.max(0,Math.min(slides.length-1,n));
+      var w=width();if(!w)return;
+      var from=sc.scrollLeft,to=n*w,d=to-from;
+      if(Math.abs(d)<2){stopAnim();sc.scrollLeft=to;paintDots(n);return}
+      stopAnim();sc.style.scrollSnapType='none';animating=true;
+      var t0=0,dur=reduce?380:Math.max(420,Math.min(760,280+Math.abs(d)*0.42));
+      function step(ts){
+        if(!animating)return;if(!t0)t0=ts;
+        var p=Math.min(1,(ts-t0)/dur),e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
+        sc.scrollLeft=from+d*e;
+        if(p<1){rafA=requestAnimationFrame(step)}
+        else{rafA=0;animating=false;restoreSnap();sc.scrollLeft=to;paintDots(n)}
+      }
+      rafA=requestAnimationFrame(step);
+    }
+    function hold(ms){resumeAt=Date.now()+(ms||6000);stopAnim()}
+    sc.addEventListener('touchstart',function(){hold(6000)},{passive:true});
+    sc.addEventListener('pointerdown',function(){hold(6000)},{passive:true});
+    sc.addEventListener('wheel',function(){hold(6000)},{passive:true});
+    ds.forEach(function(x,i){
+      x.addEventListener('click',function(){resumeAt=Date.now()+8000;animateTo(i)});
+    });
+    function tick(){
+      if(!mq.matches||!inView||document.hidden||animating||Date.now()<resumeAt)return;
+      var w=width();if(!w)return;var c=Math.round(sc.scrollLeft/w);
+      animateTo(c>=slides.length-1?0:c+1);
+    }
+    function start(){stop();timer=setInterval(tick,3200)}
+    function stop(){if(timer){clearInterval(timer);timer=null}}
+    if('IntersectionObserver' in window){new IntersectionObserver(function(es){inView=es[0].isIntersecting},{threshold:.2}).observe(sc)}
+    document.addEventListener('visibilitychange',function(){if(document.hidden){stop();stopAnim()}else if(mq.matches)start()});
+    function sync(){
+      if(mq.matches){slides.forEach(function(el){el.classList.add('in')});stopAnim();sc.scrollLeft=0;idx=-1;paintDots(0);start()}
+      else{stop();stopAnim();sc.scrollLeft=0}
+    }
+    if(mq.addEventListener)mq.addEventListener('change',sync);else mq.addListener(sync);
+    window.addEventListener('resize',function(){if(mq.matches){stopAnim();sc.scrollLeft=idx*width()}},{passive:true});
+    sync();
+  })();
+
+  /* ---------- sticky: hien sau hero, an khi toi khoi CTA cuoi ---------- */
+  var st=$('.sticky'),hero=$('.hero'),fin=$('#cb-final');
+  function onScroll(){
+    if(!st||!hero)return;
+    var past=hero.getBoundingClientRect().bottom<0;
+    var atEnd=fin?fin.getBoundingClientRect().top<window.innerHeight*.75:false;
+    st.classList.toggle('show',past&&!atEnd);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* ---------- ?debug=1 : bang chan doan tren may that ---------- */
+  if(/[?&]debug=1/.test(location.search)){
+    var dv=document.createElement('div');
+    dv.style.cssText='position:fixed;left:8px;bottom:8px;z-index:2147483647;max-width:92vw;background:#061a45;color:#fff;font:600 11px/1.5 monospace;padding:10px 12px;border-radius:10px;white-space:pre-wrap';
+    function paint(){
+      var t=$('#cb-steps-track');
+      dv.textContent='reduce-motion: '+(window.matchMedia('(prefers-reduced-motion: reduce)').matches?'BAT':'tat')+
+        '\nhover:none: '+window.matchMedia('(hover:none)').matches+
+        '\ndialog.showModal: '+(typeof (document.createElement('dialog').showModal)==='function')+
+        '\nmq<=560: '+window.matchMedia('(max-width:560px)').matches+
+        '\nscrollLeft: '+(t?Math.round(t.scrollLeft):'-')+' / w '+(t?t.clientWidth:'-')+
+        '\nUA: '+navigator.userAgent.slice(0,64);
+    }
+    paint();setInterval(paint,500);dv.addEventListener('click',function(){dv.remove()});document.body.appendChild(dv);
+  }
+})();
+</script>
+<!--AEM-END-->
+</body>
+</html>
