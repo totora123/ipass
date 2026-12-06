@@ -12,7 +12,7 @@
 <body>
 <!--AEM-START-->
 <!--
-  ===== HLB Connect x IPASS "Giao dich lien tay - Nhan ngay qua khung" | v1.8.2 =====
+  ===== HLB Connect x IPASS "Giao dich lien tay - Nhan ngay qua khung" | v1.8.3 =====
   CAN THAY TRUOC KHI GO-LIVE (tim theo tu khoa):
   1. __HEAD_BANNER__ : thay khoi .ph trong #cb-hero bang <picture> mau ngay ben duoi no.
      Desktop 2400x900, mobile 1080x1350.
@@ -439,7 +439,7 @@
 @media(prefers-reduced-motion:reduce){
   #hlbcb *{animation-duration:.01ms!important;transition-duration:.12s!important}
   #hlbcb.js .rv{opacity:1;transform:none}
-  #hlbcb .art img,#hlbcb .vd-art img,#hlbcb .sp{animation:none!important}
+  #hlbcb .art img,#hlbcb .vd-art img{animation:none!important}
 }
 
 /* ============================================================
@@ -716,7 +716,7 @@
   function spSet(el,i){el.style.backgroundPosition=(i/(SPF-1)*100)+'% 0'}
   function spStop(el){if(el._t){clearTimeout(el._t);el._t=0}el._run=false;spSet(el,SPF-1)}
   function spPlay(el,loop){
-    if(reduce||!el)return;spStop(el);el._run=true;var i=0;
+    if(!el)return;spStop(el);el._run=true;var i=0;
     (function tick(){
       if(!el._run)return;spSet(el,i);
       if(i<SPF-1){i++;el._t=setTimeout(tick,SPMS)}
@@ -729,7 +729,7 @@
     var fine=window.matchMedia&&window.matchMedia('(hover:hover) and (pointer:fine)').matches;
     cards.forEach(function(c){
       var sp=c.querySelector('.sp');if(!sp)return;
-      var m=/url\(["']?([^"')]+)/.exec(sp.style.backgroundImage||'');if(m){var im=new Image();im.src=m[1]}
+      var m=/url\(["']?([^"')]+)/.exec(sp.style.backgroundImage||'');if(m){var im=new Image();im.onload=function(){sp._ok=im.naturalWidth};im.onerror=function(){sp._ok=-1};im.src=m[1]}
       if(fine){
         c.addEventListener('mouseenter',function(){spPlay(sp,false)});
         c.addEventListener('mouseleave',function(){spStop(sp)});
@@ -857,7 +857,8 @@
     dv.style.cssText='position:fixed;left:8px;bottom:8px;z-index:2147483647;max-width:92vw;background:#061a45;color:#fff;font:600 11px/1.5 monospace;padding:10px 12px;border-radius:10px;white-space:pre-wrap';
     function paint(){
       var t=$('#cb-steps-track');
-      dv.textContent='reduce-motion: '+(window.matchMedia('(prefers-reduced-motion: reduce)').matches?'BAT':'tat')+
+      var s0=$('#cb-vgrid .sp');
+      dv.textContent='ver: v1.8.3\nsprite: '+(s0?('img '+s0._ok+' | pos '+s0.style.backgroundPosition):'none')+'\nreduce-motion: '+(window.matchMedia('(prefers-reduced-motion: reduce)').matches?'BAT':'tat')+
         '\nhover:none: '+window.matchMedia('(hover:none)').matches+
         '\ndialog.showModal: '+(typeof (document.createElement('dialog').showModal)==='function')+
         '\nmq<=560: '+window.matchMedia('(max-width:560px)').matches+
